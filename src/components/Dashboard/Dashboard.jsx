@@ -8,13 +8,13 @@ import Recommended from '../recomended';
 
 function Dashboard() {
     return (
-        <body>
-  <div class="dashboard">
+        
+  <div className="dashboard">
 
         <Sidebar/>
 
     {/* <!-- Main area --> */}
-    <main class="main">
+    <main className="main">
 
         <Navbar/>
 
@@ -28,7 +28,7 @@ function Dashboard() {
 
       {/* <!-- Content --> */}
       
-      <div class="content">
+      <div className="content">
 
         {/* <!-- Recent resources --> */}
        
@@ -41,7 +41,7 @@ function Dashboard() {
       </div>
     </main>
   </div>
-</body>)
+)
 }
 
 export default Dashboard;
