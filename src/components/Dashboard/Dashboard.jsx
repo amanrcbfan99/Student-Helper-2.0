@@ -1,7 +1,7 @@
 import Sidebar from '../sidebar';
 import Navbar from '../navbar';
 import './Dashboard.css'
-import Welcome from '../welcome';
+import Welcome from '../Welcome/welcome';
 import Statistics from '../statistics/statCard';
 import RecentResources from '../recentResources/recentResources';
 import Recommended from '../Recomendation/recomendation';
