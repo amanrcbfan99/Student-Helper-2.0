@@ -2,7 +2,7 @@ import Sidebar from '../sidebar';
 import Navbar from '../navbar';
 import './Dashboard.css'
 import Welcome from '../welcome';
-import Statistics from '../statistics';
+import Statistics from '../statistics/statCard';
 import RecentResources from '../recentResources';
 import Recommended from '../recomended';
 
