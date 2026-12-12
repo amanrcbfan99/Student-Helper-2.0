@@ -4,37 +4,39 @@
 section:has(.searchBar) {
     display: flex;
     align-items: center;
-    justify-content: flex-end;
-    gap: 22px;
+    gap: 18px;
     width: 100%;
-    padding: 10px 20px;
-    background: transparent;
-    border: none;
-    border-radius: 0;
-    box-shadow: none;
+    min-height: 82px;
+    padding: 14px 24px;
+    background: #f2f5d6;
+    border: 1px solid #e9f0af;
+    border-radius: 16px;
+    box-shadow: 0 4px 15px rgba(67, 119, 164, 0.07);
     box-sizing: border-box;
+    margin-bottom: 24px
 }
+
 
 /* Search Bar */
 
 .searchBar {
     display: flex;
     align-items: center;
-    gap: 11px;
-    width: 360px;
-    padding: 11px 15px;
-    background: #f6f9fc;
-    border: 1px solid #e5edf5;
-    border-radius: 10px;
-    color: #8493a5;
-    transition: 0.2s ease;
+    gap: 12px;
+    width: 420px;
+    padding: 13px 17px;
     margin-right: auto;
+    color: #4388bd;
+    background: #ffffff;
+    border: 1px solid #dceaf6;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(67, 119, 164, 0.05);
+    transition: 0.2s ease;
 }
 
 .searchBar:focus-within {
-    border-color: #8bbce5;
-    background: #ffffff;
-    box-shadow: 0 0 0 3px rgba(57, 133, 197, 0.08);
+    border-color: #7db5e1;
+    box-shadow: 0 0 0 4px rgba(57, 133, 197, 0.10);
 }
 
 .searchBar input {
@@ -47,7 +49,7 @@ section:has(.searchBar) {
 }
 
 .searchBar input::placeholder {
-    color: #9aa8b8;
+    color: #9aabba;
 }
 
 /* Notification */
@@ -56,21 +58,23 @@ section:has(.searchBar) {
     display: flex;
     align-items: center;
     justify-content: center;
-    width: 42px;
-    height: 42px;
+    width: 46px;
+    height: 46px;
     flex-shrink: 0;
-    color: #64748b;
-    background: #f6f9fc;
-    border: 1px solid #e8eef5;
-    border-radius: 11px;
+    color: #3985c5;
+    background: #ffffff;
+    border: 1px solid #dceaf6;
+    border-radius: 13px;
+    box-shadow: 0 3px 10px rgba(67, 119, 164, 0.06);
     cursor: pointer;
     transition: 0.2s ease;
 }
 
 .notificationIcon:hover {
-    color: #3985c5;
-    background: #edf6ff;
-    border-color: #d5e8f8;
+    color: #ffffff;
+    background: #3985c5;
+    border-color: #3985c5;
+    transform: translateY(-2px);
 }
 
 /* Profile */
@@ -79,14 +83,19 @@ section:has(.searchBar) {
     display: flex;
     align-items: center;
     gap: 11px;
-    padding: 5px 10px 5px 7px;
-    border-radius: 12px;
+    padding: 7px 15px 7px 8px;
+    background: #ffffff;
+    border: 1px solid #dceaf6;
+    border-radius: 14px;
+    box-shadow: 0 3px 10px rgba(67, 119, 164, 0.06);
     cursor: pointer;
     transition: 0.2s ease;
 }
 
 .profile:hover {
-    background: #f6f9fc;
+    background: #fafdff;
+    border-color: #a9cee9;
+    transform: translateY(-2px);
 }
 
 .profilePicture {
@@ -97,30 +106,31 @@ section:has(.searchBar) {
     height: 42px;
     flex-shrink: 0;
     overflow: hidden;
-    color: #3985c5;
-    background: #edf6ff;
-    border-radius: 50%;
+    color: #ffffff;
+    background: linear-gradient(135deg, #5ba5dc, #347dbb);
+    border: 2px solid #dceeff;
+    border-radius: 12px;
 }
 
 .profilePic {
-    width: 100%;
-    height: 100%;
     display: flex;
     align-items: center;
     justify-content: center;
+    width: 100%;
+    height: 100%;
     font-size: 14px;
     font-weight: 700;
 }
 
 .profileData h4 {
     margin: 0 0 4px;
-    color: #334155;
+    color: #30445a;
     font-size: 13px;
-    font-weight: 650;
+    font-weight: 700;
 }
 
 .profileData span {
-    color: #8493a5;
+    color: #8498ac;
     font-size: 11px;
 }
 
@@ -128,38 +138,18 @@ section:has(.searchBar) {
 
 @media (max-width: 650px) {
     section:has(.searchBar) {
-        gap: 12px;
-        padding: 12px;
+        gap: 9px;
+        padding: 11px;
     }
 
     .searchBar {
         width: auto;
         flex: 1;
         min-width: 0;
-        padding: 10px;
-    }
-
-    .searchBar input {
-        font-size: 11px;
+        padding: 11px;
     }
 
     .profileData {
         display: none;
-    }
-}
-
-@media (max-width: 400px) {
-    .searchBar input {
-        font-size: 10px;
-    }
-
-    .notificationIcon {
-        width: 38px;
-        height: 38px;
-    }
-
-    .profilePicture {
-        width: 38px;
-        height: 38px;
     }
 }
