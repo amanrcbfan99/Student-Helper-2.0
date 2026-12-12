@@ -1,5 +1,5 @@
 import Sidebar from '../sidebar';
-import Navbar from '../navbar';
+import Navbar from '../Navbar/navbar';
 import './Dashboard.css'
 import Welcome from '../Welcome/welcome';
 import Statistics from '../statistics/statCard';

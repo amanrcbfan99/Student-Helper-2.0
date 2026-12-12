@@ -1,0 +1,165 @@
+
+/* Navbar */
+
+section:has(.searchBar) {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 22px;
+    width: 100%;
+    padding: 10px 20px;
+    background: transparent;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+    box-sizing: border-box;
+}
+
+/* Search Bar */
+
+.searchBar {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    width: 360px;
+    padding: 11px 15px;
+    background: #f6f9fc;
+    border: 1px solid #e5edf5;
+    border-radius: 10px;
+    color: #8493a5;
+    transition: 0.2s ease;
+    margin-right: auto;
+}
+
+.searchBar:focus-within {
+    border-color: #8bbce5;
+    background: #ffffff;
+    box-shadow: 0 0 0 3px rgba(57, 133, 197, 0.08);
+}
+
+.searchBar input {
+    width: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: #334155;
+    font-size: 13px;
+}
+
+.searchBar input::placeholder {
+    color: #9aa8b8;
+}
+
+/* Notification */
+
+.notificationIcon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    flex-shrink: 0;
+    color: #64748b;
+    background: #f6f9fc;
+    border: 1px solid #e8eef5;
+    border-radius: 11px;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.notificationIcon:hover {
+    color: #3985c5;
+    background: #edf6ff;
+    border-color: #d5e8f8;
+}
+
+/* Profile */
+
+.profile {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    padding: 5px 10px 5px 7px;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.profile:hover {
+    background: #f6f9fc;
+}
+
+.profilePicture {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    flex-shrink: 0;
+    overflow: hidden;
+    color: #3985c5;
+    background: #edf6ff;
+    border-radius: 50%;
+}
+
+.profilePic {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.profileData h4 {
+    margin: 0 0 4px;
+    color: #334155;
+    font-size: 13px;
+    font-weight: 650;
+}
+
+.profileData span {
+    color: #8493a5;
+    font-size: 11px;
+}
+
+/* Responsive */
+
+@media (max-width: 650px) {
+    section:has(.searchBar) {
+        gap: 12px;
+        padding: 12px;
+    }
+
+    .searchBar {
+        width: auto;
+        flex: 1;
+        min-width: 0;
+        padding: 10px;
+    }
+
+    .searchBar input {
+        font-size: 11px;
+    }
+
+    .profileData {
+        display: none;
+    }
+}
+
+@media (max-width: 400px) {
+    .searchBar input {
+        font-size: 10px;
+    }
+
+    .notificationIcon {
+        width: 38px;
+        height: 38px;
+    }
+
+    .profilePicture {
+        width: 38px;
+        height: 38px;
+    }
+}
