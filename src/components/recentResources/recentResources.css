@@ -1,0 +1,154 @@
+
+.resourceList {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* Resource Row */
+
+.resourceList .card {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    width: 100%;
+    min-height: 62px;
+    padding: 9px 14px;
+    gap: 13px;
+
+    background: #ffffff;
+    border: 1px solid #e2eef7;
+    border-radius: 12px;
+
+    box-shadow: 0 3px 10px rgba(125, 180, 220, 0.06);
+    transition: 0.2s ease;
+}
+
+.resourceList .card:hover {
+    background: #f8fbff;
+    border-color: #c5dff2;
+    box-shadow: 0 4px 12px rgba(125, 180, 220, 0.12);
+}
+
+/* File Logo */
+
+.resourceList .cardLogo {
+    width: 38px;
+    height: 38px;
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #eff8ff;
+    color: #3182ce;
+    border-radius: 9px;
+}
+
+/* Title and Details */
+
+.resourceList .cardInfo {
+    flex: 1;
+    min-width: 0;
+}
+
+.resourceList .cardInfo h4 {
+    margin: 0 0 4px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #334155;
+}
+
+.resourceList .cardInfo span {
+    font-size: 12px;
+    color: #64748b;
+}
+
+/* New / Popular */
+
+.resourceList .card > h4 {
+    flex-shrink: 0;
+    margin: 0;
+    padding: 5px 10px;
+
+    background: #ecfdf3;
+    color: #16a34a;
+
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+/* Download */
+
+.resourceList .downloadBtn {
+    width: 34px;
+    height: 34px;
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #ffffff;
+    color: #64748b;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.resourceList .downloadBtn:hover {
+    background: #eff8ff;
+    color: #3182ce;
+    border-color: #bfdbfe;
+}
+.panelHeader {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    margin-bottom: 16px;
+}
+
+.panelHeader h2 {
+    margin: 0;
+}
+
+.panelHeader a {
+    margin-left: auto;
+    text-decoration: none;
+    color: #3182ce;
+    font-size: 14px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+    .resourceList .card {
+        gap: 9px;
+        padding: 8px;
+    }
+
+    .resourceList .cardInfo h4 {
+        font-size: 12px;
+    }
+
+    .resourceList .cardInfo span {
+        font-size: 10px;
+    }
+
+    .resourceList .card > h4 {
+        font-size: 10px;
+        padding: 4px 7px;
+    }
+
+    .resourceList .downloadBtn {
+        width: 30px;
+        height: 30px;
+    }
+}

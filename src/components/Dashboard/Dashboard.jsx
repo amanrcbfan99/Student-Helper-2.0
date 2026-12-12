@@ -3,8 +3,8 @@ import Navbar from '../navbar';
 import './Dashboard.css'
 import Welcome from '../welcome';
 import Statistics from '../statistics/statCard';
-import RecentResources from '../recentResources';
-import Recommended from '../recomended';
+import RecentResources from '../recentResources/recentResources';
+import Recommended from '../Recomendation/recomendation';
 
 function Dashboard() {
     return (
