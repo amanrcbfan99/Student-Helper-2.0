@@ -1,0 +1,105 @@
+
+/* Main Panel */
+
+.Panel {
+    background: #ffffff;
+    padding: 20px;
+    border: 1px solid #e2eef7;
+    border-radius: 16px;
+    box-shadow: 0 8px 24px rgba(125, 180, 220, 0.10);
+}
+
+/* Panel Title */
+
+.Title {
+    margin-bottom: 16px;
+}
+
+.Title h2 {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 650;
+    color: #334155;
+}
+
+/* Recommendation Card */
+
+.Panel .card {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 11px;
+    margin-bottom: 10px;
+
+    background: #f8fbff;
+    border: 1px solid #e8f0f7;
+    border-radius: 10px;
+
+    transition: 0.2s ease;
+}
+
+.Panel .card:last-child {
+    margin-bottom: 0;
+}
+
+.Panel .card:hover {
+    background: #eff8ff;
+    border-color: #cfe5f7;
+    transform: translateY(-2px);
+}
+
+/* Card Logo */
+
+.CardLogo {
+    width: 38px;
+    height: 38px;
+    min-width: 38px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #eaf5ff;
+    color: #3182ce;
+    border-radius: 9px;
+}
+
+/* Card Data */
+
+.CardData {
+    flex: 1;
+    min-width: 0;
+}
+
+.CardData h4 {
+    margin: 0 0 5px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #334155;
+}
+
+.CardData span {
+    font-size: 12px;
+    color: #64748b;
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+    .Panel {
+        padding: 14px;
+    }
+
+    .Panel .card {
+        padding: 9px;
+        gap: 9px;
+    }
+
+    .CardData h4 {
+        font-size: 13px;
+    }
+
+    .CardData span {
+        font-size: 11px;
+    }
+}
