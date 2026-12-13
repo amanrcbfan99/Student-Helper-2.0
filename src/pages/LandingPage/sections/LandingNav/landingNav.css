@@ -1,0 +1,139 @@
+/* Main Navbar */
+
+.landing-navbar {
+    width: 100%;
+    min-height: 76px;
+    padding: 0 6%;
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    background: #ffffff;
+    border-bottom: 1px solid #e8edf3;
+    box-sizing: border-box;
+}
+
+/* Logo and Title */
+
+.left-section {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 10px;
+}
+
+.logo {
+    width: 42px;
+    height: 42px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #eaf3ff;
+    color: #2878d0;
+    border-radius: 11px;
+}
+
+.title {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    white-space: nowrap;
+}
+
+.title h3 {
+    margin: 0;
+    padding: 0;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 1;
+    color: #243b53;
+}
+
+.title h3:last-child {
+    color: #2878d0;
+}
+
+/* Navigation Links */
+
+.center-section {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.Navlinks {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+    white-space: nowrap;
+}
+
+.Navlink {
+    color: #64748b;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    transition: color 0.2s ease;
+}
+
+.Navlink:hover {
+    color: #2878d0;
+}
+
+/* Authentication Buttons */
+
+.Auth {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 22px;
+}
+
+.login {
+    color: #334155;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.login:hover {
+    color: #2878d0;
+}
+
+.signUp {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 11px 19px;
+    background: #2878d0;
+    color: #ffffff;
+    border-radius: 9px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.signUp:hover {
+    background: #1d63b3;
+    color: #ffffff;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+    .landing-navbar {
+        grid-template-columns: 1fr auto;
+        padding: 12px 5%;
+        gap: 15px;
+    }
+
+    .center-section {
+        display: none;
+    }
+
+    .Auth {
+        gap: 12px;
+    }
+}

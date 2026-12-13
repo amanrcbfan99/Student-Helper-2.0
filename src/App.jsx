@@ -2,7 +2,9 @@ import { Home } from "lucide-react"
 import Dashboard from "./components/Dashboard/Dashboard"
 import { Routes, Route } from "react-router"
 import LandingPage from "./pages/LandingPage/landingPage"
-// import HomePagee from "./components/homePage"
+import LandingNav from "./pages/LandingPage/sections/LandingNav/landingNav"
+
+
 function Main(){
   return(
    <>
