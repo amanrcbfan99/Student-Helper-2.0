@@ -1,10 +1,11 @@
-import Sidebar from '../sidebar';
+import Sidebar from '../sideBar/sidebar';
 import Navbar from '../Navbar/navbar';
 import './Dashboard.css'
 import Welcome from '../Welcome/welcome';
 import Statistics from '../statistics/statCard';
 import RecentResources from '../recentResources/recentResources';
 import Recommended from '../Recomendation/recomendation';
+import HomePage from '../homePage';
 
 function Dashboard() {
     return (
