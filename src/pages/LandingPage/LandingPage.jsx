@@ -1,11 +1,13 @@
-import Hero from "./sections/Hero/hero"
-import LandingNav from "./sections/LandingNav/landingNav"
-function LandingPage(){
-    return(
+import Hero from "./sections/Hero/hero";
+import LandingNav from "./sections/LandingNav/landingNav";
+
+function Landingpage(){
+    return (
         <>
-            {/* <LandingNav/> */}
-            <Hero/>
+            <LandingNav/>
+            <Hero />
         </>
+        
     )
 }
-export default LandingPage
+export default Landingpage
