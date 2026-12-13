@@ -1,0 +1,403 @@
+
+/* ================================
+   AUTH OVERLAY
+================================ */
+
+.AuthOverlay {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+
+    display: flex;
+    justify-content: flex-end;
+
+    background: rgba(15, 23, 42, 0.18);
+    backdrop-filter: blur(4px);
+    -webkit-backdrop-filter: blur(4px);
+
+    animation: overlayFade 0.3s ease forwards;
+}
+
+
+/* ================================
+   AUTH DRAWER
+================================ */
+
+.AuthDrawer {
+    position: relative;
+
+    width: 30%;
+    min-width: 380px;
+    max-width: 500px;
+    height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 40px;
+
+    background: rgba(255, 255, 255, 0.96);
+    border-left: 1px solid rgba(255, 255, 255, 0.7);
+    box-shadow: -12px 0 40px rgba(15, 23, 42, 0.10);
+
+    overflow-y: auto;
+
+    animation: drawerSlide 0.4s ease forwards;
+}
+
+
+/* ================================
+   SIGNUP CARD
+================================ */
+
+.signUpCard {
+    position: relative;
+
+    width: 100%;
+    max-width: 400px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 26px;
+
+    margin: auto;
+    padding: 28px 0;
+}
+
+
+/* ================================
+   PLATFORM LOGO
+================================ */
+
+.platform {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    min-height: 46px;
+}
+
+.platform .logo {
+    width: 46px;
+    height: 46px;
+    flex-shrink: 0;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    color: #2563eb;
+    background: #eff6ff;
+
+    border: 1px solid #dbeafe;
+    border-radius: 12px;
+
+    /* Desktop: 16px down */
+    transform: translateY(16px);
+}
+
+.platform .logo svg {
+    display: block;
+    width: 30px;
+    height: 30px;
+}
+
+
+/* ================================
+   PLATFORM TITLE
+================================ */
+
+.platform .title {
+    display: flex;
+    gap: 5px;
+    align-items: center;
+}
+
+.platform .title h3 {
+    margin: 0;
+
+    font-size: 19px;
+    font-weight: 700;
+    color: #172554;
+}
+
+
+/* ================================
+   CLOSE BUTTON
+================================ */
+
+.closeDrawer {
+    position: absolute;
+    top: 0;
+    right: 0;
+}
+
+.closeDrawer button {
+    width: 38px;
+    height: 38px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border: none;
+    border-radius: 50%;
+
+    color: #64748b;
+    background: #f1f5f9;
+
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.closeDrawer button:hover {
+    color: #1e40af;
+    background: #dbeafe;
+}
+
+
+/* ================================
+   HEADING
+================================ */
+
+.heading {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.heading .titleTop {
+    margin: 0;
+
+    color: #2563eb;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.heading h1 {
+    margin: 0;
+
+    color: #172554;
+    font-size: clamp(25px, 3vw, 32px);
+    font-weight: 700;
+}
+
+
+/* ================================
+   SIGNUP FORM
+================================ */
+
+.signUpCard form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.signUpCard form input {
+    width: 100%;
+    height: 50px;
+
+    padding: 0 15px;
+
+    font-size: 14px;
+    color: #1e293b;
+
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 9px;
+
+    outline: none;
+    transition: 0.2s ease;
+    box-sizing: border-box;
+}
+
+.signUpCard form input::placeholder {
+    color: #94a3b8;
+}
+
+.signUpCard form input:focus {
+    background: #ffffff;
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.10);
+}
+
+
+/* ================================
+   SUBMIT BUTTON
+================================ */
+
+.signUpCard form .submit {
+    width: 100%;
+    height: 50px;
+
+    border: none;
+    border-radius: 9px;
+
+    color: #ffffff;
+    background: #2563eb;
+
+    font-size: 15px;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.signUpCard form .submit:hover {
+    background: #1d4ed8;
+    transform: translateY(-1px);
+}
+
+
+/* ================================
+   TERMS TEXT
+================================ */
+
+.signUpCard form span {
+    color: #94a3b8;
+    font-size: 12px;
+    line-height: 1.6;
+    text-align: center;
+}
+
+
+/* ================================
+   LOGIN SWITCH
+================================ */
+
+.changeAuth {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.changeAuth p {
+    margin: 0;
+
+    color: #64748b;
+    font-size: 14px;
+}
+
+
+/* ================================
+   ANIMATIONS
+================================ */
+
+@keyframes overlayFade {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes drawerSlide {
+    from {
+        transform: translateX(100%);
+    }
+
+    to {
+        transform: translateX(0);
+    }
+}
+
+
+/* ================================
+   TABLET
+================================ */
+
+@media (max-width: 1100px) {
+    .AuthDrawer {
+        width: 48%;
+        min-width: 360px;
+    }
+
+    .signUpCard {
+        max-width: 380px;
+    }
+}
+
+
+/* ================================
+   MOBILE
+================================ */
+
+@media (max-width: 768px) {
+    .AuthDrawer {
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+
+        padding: 35px 28px;
+    }
+
+    .signUpCard {
+        max-width: 420px;
+    }
+
+    .platform .logo {
+        transform: translateY(20px);
+    }
+}
+
+
+/* ================================
+   SMALL MOBILE
+================================ */
+
+@media (max-width: 480px) {
+    .AuthDrawer {
+        padding: 28px 22px;
+    }
+
+    .signUpCard {
+        gap: 22px;
+    }
+
+    .platform .logo {
+        width: 42px;
+        height: 42px;
+
+        transform: translateY(16px);
+    }
+
+    .platform .logo svg {
+        width: 27px;
+        height: 27px;
+    }
+
+    .platform .title h3 {
+        font-size: 17px;
+    }
+
+    .heading h1 {
+        font-size: 26px;
+    }
+
+    .signUpCard form input,
+    .signUpCard form .submit {
+        height: 48px;
+    }
+}
+
+
+/* ================================
+   REDUCED MOTION
+================================ */
+
+@media (prefers-reduced-motion: reduce) {
+    .AuthOverlay,
+    .AuthDrawer {
+        animation: none;
+    }
+
+    .closeDrawer button,
+    .signUpCard form input,
+    .signUpCard form .submit {
+        transition: none;
+    }
+}
