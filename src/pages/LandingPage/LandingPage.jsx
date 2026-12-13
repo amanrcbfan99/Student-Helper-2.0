@@ -3,8 +3,7 @@ import LandingNav from "./sections/LandingNav/landingNav"
 function LandingPage(){
     return(
         <>
-            
-            <LandingNav/>
+            {/* <LandingNav/> */}
             <Hero/>
         </>
     )

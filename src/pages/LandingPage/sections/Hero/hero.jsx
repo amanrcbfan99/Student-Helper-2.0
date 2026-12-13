@@ -1,8 +1,12 @@
 import { Link } from "react-router"
 import { Zap, CircleCheckBig } from "lucide-react"
 import "./hero.css"
+import LandingNav from "../LandingNav/landingNav"
 function Hero(){
     return (
+        <>
+        {/* <LandingNav/> */}
+        
         <div className="HeroPage">
             <div className="tagline">
                 <span><Zap size={15}/>Your Academic Companion</span>
@@ -32,7 +36,7 @@ function Hero(){
                 </span>
             </div>
         </div>
-
+        </>
     )
 }
 

@@ -1,139 +1,365 @@
-/* Main Navbar */
+
+/* =====================================================
+   LANDING NAVBAR
+===================================================== */
 
 .landing-navbar {
-    width: 100%;
-    min-height: 76px;
-    padding: 0 6%;
+    position: relative;
+    width: calc(100% - 48px);
+    max-width: 1240px;
+    height: 60px;
+    margin: 10px auto 0;
+    padding: 0 14px 0 12px;
+
     display: grid;
     grid-template-columns: 1fr auto 1fr;
+    grid-template-areas: "left center auth";
     align-items: center;
-    background: #ffffff;
-    border-bottom: 1px solid #e8edf3;
+    column-gap: 24px;
+
+    background: rgba(255, 255, 255, 0.88);
+    -webkit-backdrop-filter: saturate(180%) blur(12px);
+    backdrop-filter: saturate(180%) blur(12px);
+
+    border: 1px solid rgba(226, 232, 240, 0.9);
+    border-radius: 18px;
+
+    box-shadow:
+        0 10px 30px rgba(15, 23, 42, 0.08),
+        0 2px 6px rgba(15, 23, 42, 0.04);
+
     box-sizing: border-box;
 }
 
-/* Logo and Title */
+.landing-navbar *,
+.landing-navbar *::before,
+.landing-navbar *::after {
+    box-sizing: border-box;
+}
 
-.left-section {
+/* =====================================================
+   LEFT SECTION: LOGO + TITLE
+===================================================== */
+
+.landing-navbar .left-section {
+    grid-area: left;
+
     display: flex;
     align-items: center;
     justify-content: flex-start;
-    gap: 10px;
+    gap: 12px;
+
+    min-width: 0;
+    height: 100%;
 }
 
-.logo {
-    width: 42px;
-    height: 42px;
+.landing-navbar .logo {
+    width: 38px;
+    height: 38px;
     flex-shrink: 0;
+
     display: flex;
     align-items: center;
     justify-content: center;
-    background: #eaf3ff;
+
+    background: linear-gradient(135deg, #eaf3ff 0%, #d6e8ff 100%);
     color: #2878d0;
-    border-radius: 11px;
+
+    border-radius: 12px;
+    line-height: 0;
+
+    margin: 0;
+    transform: none;
 }
 
-.title {
+.landing-navbar .logo svg {
+    width: 21px;
+    height: 21px;
+    display: block;
+    margin: 0;
+    transform: none;
+}
+
+.landing-navbar .title {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+
+    white-space: nowrap;
+    min-width: 0;
+}
+
+.landing-navbar .title h3 {
+    margin: 0;
+    padding: 0;
+
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 1;
+    letter-spacing: -0.01em;
+
+    color: #243b53;
+}
+
+.landing-navbar .title h3:last-child {
+    color: #2878d0;
+}
+
+/* =====================================================
+   CENTER SECTION: NAVIGATION LINKS
+===================================================== */
+
+.landing-navbar .center-section {
+    grid-area: center;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    min-width: 0;
+    height: 100%;
+}
+
+.landing-navbar .Navlinks {
     display: flex;
     align-items: center;
     gap: 4px;
     white-space: nowrap;
 }
 
-.title h3 {
-    margin: 0;
-    padding: 0;
-    font-size: 20px;
-    font-weight: 700;
-    line-height: 1;
-    color: #243b53;
-}
+.landing-navbar .Navlink {
+    padding: 9px 16px;
 
-.title h3:last-child {
-    color: #2878d0;
-}
-
-/* Navigation Links */
-
-.center-section {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-}
-
-.Navlinks {
-    display: flex;
-    align-items: center;
-    gap: 32px;
-    white-space: nowrap;
-}
-
-.Navlink {
     color: #64748b;
     text-decoration: none;
+
     font-size: 14px;
     font-weight: 500;
-    transition: color 0.2s ease;
+    line-height: 1;
+
+    border-radius: 999px;
+
+    transition: color 0.2s ease, background-color 0.2s ease;
 }
 
-.Navlink:hover {
+.landing-navbar .Navlink:hover {
     color: #2878d0;
+    background: #eef5ff;
 }
 
-/* Authentication Buttons */
+/* =====================================================
+   RIGHT SECTION: AUTH BUTTONS
+===================================================== */
 
-.Auth {
+.landing-navbar .Auth {
+    grid-area: auth;
+
     display: flex;
     align-items: center;
     justify-content: flex-end;
-    gap: 22px;
+    gap: 14px;
+
+    height: 100%;
 }
 
-.login {
-    color: #334155;
+.landing-navbar .login {
+    padding: 8px 16px;
+
+    color: #2878d0;
+    background: #eef5ff;
+
+    border: 1px solid #cfe2fb;
+    border-radius: 12px;
+
     text-decoration: none;
     font-size: 14px;
     font-weight: 600;
+    line-height: 1;
+
+    transition:
+        color 0.2s ease,
+        background-color 0.2s ease,
+        border-color 0.2s ease;
 }
 
-.login:hover {
-    color: #2878d0;
+.landing-navbar .login:hover {
+    color: #1d63b3;
+    background: #dcebff;
+    border-color: #b5d3f8;
 }
 
-.signUp {
+.landing-navbar .signUp {
     display: inline-flex;
     align-items: center;
     justify-content: center;
     gap: 8px;
-    padding: 11px 19px;
+
+    padding: 9px 18px;
+
     background: #2878d0;
     color: #ffffff;
-    border-radius: 9px;
+
+    border-radius: 12px;
     text-decoration: none;
+
     font-size: 14px;
     font-weight: 600;
+    line-height: 1;
     white-space: nowrap;
+
+    box-shadow: 0 6px 14px rgba(40, 120, 208, 0.28);
+
+    transition:
+        background-color 0.2s ease,
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
 }
 
-.signUp:hover {
+.landing-navbar .signUp:hover {
     background: #1d63b3;
     color: #ffffff;
+    transform: translateY(-1px);
+    box-shadow: 0 8px 18px rgba(40, 120, 208, 0.34);
 }
 
-/* Responsive */
+/* =====================================================
+   LAPTOPS
+===================================================== */
+
+@media (max-width: 1100px) and (min-width: 769px) {
+    .landing-navbar {
+        column-gap: 12px;
+    }
+
+    .landing-navbar .Navlink {
+        padding: 9px 12px;
+    }
+
+    .landing-navbar .Auth {
+        gap: 8px;
+    }
+}
+
+/* =====================================================
+   TABLETS AND MOBILE
+===================================================== */
 
 @media (max-width: 768px) {
     .landing-navbar {
+        width: calc(100% - 32px);
+        height: 48px;
+        min-height: 48px;
+
+        margin: 8px auto 0;
+        padding: 5px 12px;
+
         grid-template-columns: 1fr auto;
-        padding: 12px 5%;
-        gap: 15px;
+        grid-template-areas: "left auth";
+        column-gap: 10px;
+
+        border-radius: 14px;
     }
 
-    .center-section {
+    .landing-navbar .center-section {
         display: none;
     }
 
-    .Auth {
-        gap: 12px;
+    .landing-navbar .left-section {
+        gap: 8px;
+        height: 100%;
+        align-items: center;
+    }
+
+    .landing-navbar .logo {
+        width: 34px;
+        height: 34px;
+        margin: 0;
+        transform: none;
+        border-radius: 9px;
+    }
+
+    .landing-navbar .logo svg {
+        width: 19px;
+        height: 19px;
+        margin: 0;
+        transform: none;
+    }
+
+    .landing-navbar .title {
+        gap: 4px;
+    }
+
+    .landing-navbar .title h3 {
+        font-size: 15px;
+    }
+
+    .landing-navbar .Auth {
+        gap: 6px;
+        height: 100%;
+    }
+
+    .landing-navbar .login {
+        padding: 7px 11px;
+        font-size: 12px;
+        border-radius: 9px;
+    }
+
+    .landing-navbar .signUp {
+        padding: 8px 12px;
+        font-size: 12px;
+        border-radius: 9px;
+    }
+
+    .landing-navbar .signUp svg {
+        display: none;
+    }
+}
+
+/* =====================================================
+   SMALL PHONES
+===================================================== */
+
+@media (max-width: 480px) {
+    .landing-navbar {
+        width: calc(100% - 20px);
+        margin-top: 8px;
+        padding: 5px 10px;
+    }
+
+    .landing-navbar .left-section {
+        gap: 8px;
+    }
+
+    .landing-navbar .title h3 {
+        font-size: 14px;
+    }
+}
+
+/* =====================================================
+   VERY SMALL PHONES
+===================================================== */
+
+@media (max-width: 360px) {
+    .landing-navbar {
+        padding: 5px 9px;
+    }
+
+    .landing-navbar .logo {
+        width: 32px;
+        height: 32px;
+    }
+
+    .landing-navbar .title h3 {
+        font-size: 13px;
+    }
+
+    .landing-navbar .login {
+        padding: 7px 8px;
+        font-size: 11px;
+    }
+
+    .landing-navbar .signUp {
+        padding: 8px 10px;
+        font-size: 11px;
     }
 }
