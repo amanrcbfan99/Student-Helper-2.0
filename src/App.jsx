@@ -6,8 +6,6 @@ function Main(){
   return(
    <>
       <Routes>
-        <Route path="/" element={<HomePagee/>}/>
-        <Route path="/dashboard" element={<Dashboard/>}/>
       </Routes>
    </>
   )
