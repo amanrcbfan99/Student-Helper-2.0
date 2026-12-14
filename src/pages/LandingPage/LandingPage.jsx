@@ -6,6 +6,7 @@ import LandingPagePreview from "./sections/DashboardPreview/DashboardPreview";
 
 function Landingpage(){
     const [isDrawerOpen, SetIsDrawerOpen]=useState(false)
+    const [authMode, setAuthMode]= useState("signUp")
 
     const OpenAuth = ()=>{
         SetIsDrawerOpen(true)
@@ -13,12 +14,18 @@ function Landingpage(){
     const CloseAuth = ()=>{
         SetIsDrawerOpen(false)
     }
+    const SignUpMode = ()=>{
+        setAuthMode("SignUp")
+    }
+    const LoginMode = ()=>{
+        setAuthMode("Login")
+    }
     return (
         <>
             <LandingNav OpenEvent={OpenAuth}/>
             <Hero OpenEvent={OpenAuth}/>
             <LandingPagePreview OpenEvent={OpenAuth}/>
-            {isDrawerOpen?<SignUp CloseEvent={CloseAuth}/>:null}
+            {isDrawerOpen?<SignUp CloseEvent={CloseAuth} SignUpMode={SignUpMode} LoginMode={LoginMode} authMode={authMode}/>:null}
         </>
         
     )

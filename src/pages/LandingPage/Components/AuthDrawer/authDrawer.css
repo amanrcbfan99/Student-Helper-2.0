@@ -64,7 +64,14 @@
     margin: auto;
     padding: 28px 0;
 }
-
+.LoginBtn{
+    cursor: pointer;
+    color: #2563eb;
+}
+.SignUpBtn {
+    cursor: pointer;
+    color: #2563eb;
+}
 
 /* ================================
    PLATFORM LOGO
@@ -243,6 +250,10 @@
 
     cursor: pointer;
     transition: 0.2s ease;
+    
+}
+.submit p{
+    margin-top: 13px;
 }
 
 .signUpCard form .submit:hover {
