@@ -38,6 +38,8 @@ import StudyMarketPlace from "./StudyMarketPlace";
 import MockTest from "./MockTests";
 import LeaderboardAndPointsSystem from "./LeaderboardAndPointsSystem";
 import MyLibrary from "./MyLibrary";
+import Reviews from "./Reviews";
+import FinalCTA from "./FinalCTa";
 function DashboardPreview() {
 
 
@@ -132,9 +134,14 @@ function DashboardPreview() {
                 <MyLibrary/>
 
 
+
                 {/* REVIEWS */}
 
-                
+                <Reviews/>
+
+                {/* FINAL CTA */}
+
+                <FinalCTA/>
 
 
                 {/* FOOTER */}
