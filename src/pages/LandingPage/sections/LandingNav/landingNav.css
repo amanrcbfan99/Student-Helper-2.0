@@ -1,4 +1,3 @@
-
 /* =====================================================
    LANDING NAVBAR
 ===================================================== */
@@ -23,16 +22,16 @@
     align-items: center;
     column-gap: 24px;
 
-    background: rgba(255, 255, 255, 0.88);
-    -webkit-backdrop-filter: saturate(180%) blur(12px);
-    backdrop-filter: saturate(180%) blur(12px);
+    background: rgba(255, 255, 255, 0.85);
+    -webkit-backdrop-filter: saturate(180%) blur(14px);
+    backdrop-filter: saturate(180%) blur(14px);
 
-    border: 1px solid rgba(226, 232, 240, 0.9);
+    border: 1px solid rgba(207, 226, 251, 0.85);
     border-radius: 18px;
 
     box-shadow:
-        0 10px 30px rgba(15, 23, 42, 0.08),
-        0 2px 6px rgba(15, 23, 42, 0.04);
+        0 12px 32px rgba(11, 27, 58, 0.1),
+        0 2px 6px rgba(11, 27, 58, 0.05);
 
     box-sizing: border-box;
 }
@@ -41,6 +40,11 @@
 .landing-navbar *::before,
 .landing-navbar *::after {
     box-sizing: border-box;
+}
+
+.landing-navbar button {
+    font-family: inherit;
+    cursor: pointer;
 }
 
 
@@ -69,8 +73,9 @@
     align-items: center;
     justify-content: center;
 
-    background: linear-gradient(135deg, #eaf3ff 0%, #d6e8ff 100%);
-    color: #2878d0;
+    background: linear-gradient(135deg, #3b8be8 0%, #1d63b3 100%);
+    color: #ffffff;
+    box-shadow: 0 6px 14px rgba(40, 120, 208, 0.35);
 
     border-radius: 12px;
     line-height: 0;
@@ -101,11 +106,11 @@
     padding: 0;
 
     font-size: 18px;
-    font-weight: 700;
+    font-weight: 800;
     line-height: 1;
-    letter-spacing: -0.01em;
+    letter-spacing: -0.02em;
 
-    color: #243b53;
+    color: #0b1b3a;
 }
 
 .landing-navbar .title h3:last-child {
@@ -138,7 +143,7 @@
 .landing-navbar .Navlink {
     padding: 9px 16px;
 
-    color: #64748b;
+    color: #4a5b75;
     text-decoration: none;
 
     font-size: 14px;
@@ -151,8 +156,8 @@
 }
 
 .landing-navbar .Navlink:hover {
-    color: #2878d0;
-    background: #eef5ff;
+    color: #1d63b3;
+    background: #eaf3ff;
 }
 
 
@@ -166,24 +171,66 @@
     display: flex;
     align-items: center;
     justify-content: flex-end;
-    gap: 14px;
+    gap: 10px;
 
     height: 100%;
 }
 
-.landing-navbar .login {
-    padding: 8px 16px;
+/* SignUp: main solid blue button */
+.landing-navbar .signUp {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
 
-    color: #2878d0;
-    background: #eef5ff;
+    padding: 10px 20px;
 
-    border: 1px solid #cfe2fb;
+    background: linear-gradient(180deg, #3b8be8 0%, #1d63b3 100%);
+    color: #ffffff;
+
+    border: 1px solid rgba(255, 255, 255, 0.2);
     border-radius: 12px;
 
-    text-decoration: none;
     font-size: 14px;
     font-weight: 600;
     line-height: 1;
+    white-space: nowrap;
+
+    box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.3),
+        0 8px 18px rgba(29, 99, 179, 0.32);
+
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.landing-navbar .signUp:hover {
+    transform: translateY(-1px);
+    box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.3),
+        0 12px 24px rgba(29, 99, 179, 0.42);
+}
+
+/* Login: white button with a thin blue border */
+.landing-navbar .login {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    padding: 10px 18px;
+
+    color: #0b1b3a;
+    background: #ffffff;
+
+    border: 1px solid #d3e2f6;
+    border-radius: 12px;
+
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1;
+    white-space: nowrap;
 
     transition:
         color 0.2s ease,
@@ -191,44 +238,19 @@
         border-color 0.2s ease;
 }
 
+.landing-navbar .login svg {
+    color: #2878d0;
+    transition: transform 0.2s ease;
+}
+
 .landing-navbar .login:hover {
     color: #1d63b3;
-    background: #dcebff;
-    border-color: #b5d3f8;
+    background: #f3f8ff;
+    border-color: #2878d0;
 }
 
-.landing-navbar .signUp {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 8px;
-
-    padding: 9px 18px;
-
-    background: #4085ce;
-    color: #ffffff;
-
-    border-radius: 12px;
-    text-decoration: none;
-
-    font-size: 14px;
-    font-weight: 600;
-    line-height: 1;
-    white-space: nowrap;
-    border: 1px solid #0d4581;
-    box-shadow: 0 6px 14px rgba(40, 120, 208, 0.28);
-
-    transition:
-        background-color 0.2s ease,
-        transform 0.2s ease,
-        box-shadow 0.2s ease;
-}
-
-.landing-navbar .signUp:hover {
-    background: #1d63b3;
-    color: #ffffff;
-    transform: translateY(-1px);
-    box-shadow: 0 8px 18px rgba(40, 120, 208, 0.34);
+.landing-navbar .login:hover svg {
+    transform: translateX(3px);
 }
 
 
@@ -311,7 +333,7 @@
     }
 
     .landing-navbar .login {
-        padding: 7px 11px;
+        padding: 8px 12px;
         font-size: 12px;
         border-radius: 9px;
     }
@@ -322,7 +344,8 @@
         border-radius: 9px;
     }
 
-    .landing-navbar .signUp svg {
+   
+    .landing-navbar .login svg {
         display: none;
     }
 }
@@ -368,12 +391,12 @@
     }
 
     .landing-navbar .login {
-        padding: 7px 8px;
+        padding: 7px 9px;
         font-size: 11px;
     }
 
     .landing-navbar .signUp {
-        padding: 8px 10px;
+        padding: 7px 10px;
         font-size: 11px;
     }
 }
