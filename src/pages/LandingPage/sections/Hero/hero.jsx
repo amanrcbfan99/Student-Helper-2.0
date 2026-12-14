@@ -2,10 +2,9 @@ import { Link } from "react-router"
 import { Zap, CircleCheckBig } from "lucide-react"
 import "./hero.css"
 import LandingNav from "../LandingNav/landingNav"
-function Hero(){
+function Hero({OpenEvent}){
     return (
         <>
-        {/* <LandingNav/> */}
         
         <div className="HeroPage">
             <div className="tagline">
@@ -26,8 +25,8 @@ function Hero(){
             </div>
 
             <div className="bottomLinks">
-                <Link to={"/signup"} className="getStarted">Get Started</Link>
-                <Link to={"/explore"} className="ExploreResources">Explore Resources</Link>
+                <button onClick={OpenEvent} className="getStarted">Get Started</button>
+                <button className="ExploreResources">Explore Resources</button>
             </div>
 
             <div className="trust">

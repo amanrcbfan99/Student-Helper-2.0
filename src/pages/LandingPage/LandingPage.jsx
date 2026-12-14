@@ -14,7 +14,7 @@ function Landingpage(){
     return (
         <>
             <LandingNav OpenEvent={OpenAuth}/>
-            <Hero />
+            <Hero OpenEvent={OpenAuth}/>
             {isDrawerOpen?<SignUp CloseEvent={CloseAuth}/>:null}
         </>
         
