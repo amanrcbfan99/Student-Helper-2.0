@@ -25,7 +25,7 @@ function LandingNav({OpenEvent}){
                 </div>
                 <div className="Auth">
                     <button className="signUp" onClick={OpenEvent}>SignUp</button>
-                    <button className="login">Login</button> <ArrowRight size={15}/>
+                    <button className="login">Login <ArrowRight size={15}/> </button> 
                 </div>
             </div>
         </>

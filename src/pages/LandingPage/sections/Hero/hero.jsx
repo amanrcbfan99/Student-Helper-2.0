@@ -35,8 +35,9 @@ function Hero({OpenEvent}){
                 </span>
             </div>
         </div>
+        
         </>
+        
     )
 }
-
 export default Hero
