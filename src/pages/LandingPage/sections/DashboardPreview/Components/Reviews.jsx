@@ -1,6 +1,11 @@
 import { Users, BookMarked, Star, ShoppingBag } from "lucide-react"
 
 function Reviews(){
+    const reviewCategories = [
+        "Book Reviews",
+        "Seller Reviews",
+        "Buyer Reviews"
+    ];
     return (
             <div className="part review-part">
 

@@ -1,6 +1,40 @@
 import { ShoppingBag, Upload, ArrowRight, BookMarked, ShieldCheck } from "lucide-react";
 
 function StudyMarketPlace(){
+    const books = [
+        {
+            title: "Applied Mathematics",
+            author: "Academic Edition",
+            price: "19rs",
+            category: "Maths",
+            color: "book-blue",
+            label: "Paid"
+        },
+        {
+            title: "Applied Physics",
+            author: "Study Edition",
+            price: "Free",
+            category: "Physics",
+            color: "book-purple",
+            label: "FREE"
+        },
+        {
+            title: "Programming in C",
+            author: "Learning Series",
+            price: "19rs",
+            category: "Programming",
+            color: "book-yellow",
+            label: "PAID"
+        },
+        {
+            title: "DSA",
+            author: "Student Edition",
+            price: "Free",
+            category: "Computer Science",
+            color: "book-green",
+            label: "Free"
+        }
+    ];
     const usedBooks = [
         {
             title: "Engineering Mathematics",
