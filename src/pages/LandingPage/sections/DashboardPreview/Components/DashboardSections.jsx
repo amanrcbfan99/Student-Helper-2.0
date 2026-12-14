@@ -36,6 +36,7 @@ import StudyResources from "./StudyResources";
 import DigitalLibrary from "./DigitalLibrary";
 import StudyMarketPlace from "./StudyMarketPlace";
 import MockTest from "./MockTests";
+import LeaderboardAndPointsSystem from "./LeaderboardAndPointsSystem";
 function DashboardPreview() {
 
 
@@ -76,14 +77,6 @@ function DashboardPreview() {
         }
     ];
 
-
-    const leaderboard = [
-        { rank: "01", name: "Rahul Sharma", points: "2,450", initials: "RS" },
-        { rank: "02", name: "Priya Singh", points: "2,180", initials: "PS" },
-        { rank: "03", name: "Aman Verma", points: "1,950", initials: "AV" },
-        { rank: "04", name: "Rohit Kumar", points: "1,820", initials: "RK" },
-        { rank: "05", name: "Neha Gupta", points: "1,750", initials: "NG" }
-    ];
 
     
     const reviewCategories = [
@@ -130,7 +123,7 @@ function DashboardPreview() {
 
                 {/* LEADERBOARD */}
 
-                
+                <LeaderboardAndPointsSystem/>
 
 
                 {/* MY LIBRARY */}
