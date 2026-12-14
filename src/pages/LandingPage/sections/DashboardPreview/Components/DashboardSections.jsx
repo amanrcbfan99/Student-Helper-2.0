@@ -1,33 +1,3 @@
-import {
-    BookOpen,
-    FileText,
-    Library,
-    ShoppingBag,
-    ClipboardCheck,
-    Trophy,
-    Download,
-    ArrowRight,
-    ArrowUpRight,
-    GraduationCap,
-    Star,
-    Crown,
-    Search,
-    BookMarked,
-    Bookmark,
-    ShieldCheck,
-    CheckCircle2,
-    Users,
-    Sparkles,
-    Quote,
-    Medal,
-    TrendingUp,
-    Clock,
-    Layers,
-    Heart,
-    Upload,
-    Eye,
-    Zap
-} from "lucide-react";
 
 import "./DashboardSections.css";
 import StatsAndTagline from "./Stats";
