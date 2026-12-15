@@ -2,7 +2,7 @@ import { ArrowRight, GraduationCap } from "lucide-react"
 import { Link } from "react-router"
 import "./landingNav.css"
 
-function LandingNav({OpenEvent}){
+function LandingNav({OpenEvent , LoginMode}){
 
     return(
         <>
@@ -26,7 +26,10 @@ function LandingNav({OpenEvent}){
                 </div>
                 <div className="Auth">
                     <button className="signUp" onClick={OpenEvent}>SignUp</button>
-                    <button className="login">Login <ArrowRight size={15}/> </button> 
+                    <button className="login" onClick={async ()=>{
+                        await LoginMode()
+                        OpenEvent()
+                    }}>Login <ArrowRight size={15}/> </button> 
                 </div>
             </div>
         </>

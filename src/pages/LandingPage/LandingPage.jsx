@@ -22,7 +22,7 @@ function Landingpage(){
     }
     return (
         <>
-            <LandingNav OpenEvent={OpenAuth}/>
+            <LandingNav OpenEvent={OpenAuth} LoginMode={LoginMode}/>
             <Hero OpenEvent={OpenAuth}/>
             <LandingPagePreview OpenEvent={OpenAuth}/>
             {isDrawerOpen?<SignUp CloseEvent={CloseAuth} SignUpMode={SignUpMode} LoginMode={LoginMode} authMode={authMode}/>:null}
