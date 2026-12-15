@@ -29,7 +29,7 @@ function LandingNav({OpenEvent , LoginMode}){
                     <button className="login" onClick={async ()=>{
                         await LoginMode()
                         OpenEvent()
-                    }}>Login <ArrowRight size={15}/> </button> 
+                    }}>Login <ArrowRight id="arrowRight" size={15}/> </button> 
                 </div>
             </div>
         </>
