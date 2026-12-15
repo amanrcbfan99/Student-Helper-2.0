@@ -9,7 +9,7 @@ import MockTest from "./MockTests";
 import LeaderboardAndPointsSystem from "./LeaderboardAndPointsSystem";
 import MyLibrary from "./MyLibrary";
 import Reviews from "./Reviews";
-import FinalCTA from "./FinalCTa";
+import FinalCta from "./LastBaner";
 import Footer from "./Footer";
 function DashboardPreview() {
 
@@ -66,7 +66,7 @@ function DashboardPreview() {
 
                 {/* FINAL CTA */}
 
-                <FinalCTA/>
+                <FinalCta/>
 
 
                 {/* FOOTER */}

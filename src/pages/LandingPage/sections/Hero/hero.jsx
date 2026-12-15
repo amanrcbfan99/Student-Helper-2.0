@@ -6,7 +6,7 @@ function Hero({OpenEvent}){
     return (
         <>
         
-        <div className="HeroPage">
+        <div id="HeroPage" className="HeroPage">
             <div className="tagline">
                 <span><Zap size={15}/>Your Academic Companion</span>
             </div>

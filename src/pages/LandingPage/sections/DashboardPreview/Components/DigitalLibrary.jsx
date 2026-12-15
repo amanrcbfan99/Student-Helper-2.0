@@ -99,7 +99,7 @@ function DigitalLibrary(){
 
                     <div className="center-btn">
                         <button className="outline-btn">
-                            Explore E-Books <ArrowRight size={16} />
+                            Explore more E-Books <ArrowRight size={16} />
                         </button>
                     </div>
 

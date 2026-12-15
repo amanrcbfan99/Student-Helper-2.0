@@ -3,6 +3,7 @@ import { Link } from "react-router"
 import "./landingNav.css"
 
 function LandingNav({OpenEvent}){
+
     return(
         <>
             <div className="landing-navbar">
@@ -17,10 +18,10 @@ function LandingNav({OpenEvent}){
                 </div>
                 <div className="center-section">
                     <div className="Navlinks">
-                        <Link  className="Navlink" to="/">Home</Link>
-                        <Link className="Navlink" to="/explore" >Explore</Link>
-                        <Link className="Navlink" to="/features" >Features</Link>
-                        <Link className="Navlink" to="/about">About</Link>
+                        <a className="Navlink" href="#HeroPage">Home</a>
+                        <a className="Navlink" href="#features" >Features</a>
+                        <a className="Navlink" href="#part papers-part" >Explore</a>
+                        <a className="Navlink" href="#Last-banner">About</a>
                     </div>
                 </div>
                 <div className="Auth">

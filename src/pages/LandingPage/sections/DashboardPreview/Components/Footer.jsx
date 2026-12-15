@@ -3,7 +3,7 @@ import { GraduationCap } from "lucide-react"
 function Footer(){
     return (
         
-                <footer className="page-footer">
+                <footer id="Page-Footer" className="page-footer">
 
                     <div className="footer-left">
 

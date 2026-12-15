@@ -36,14 +36,12 @@ function MockTest(){
 
                             <div>
                                 <CheckCircle2 size={17} />
-                                Affordable tests starting at ₹19
+                                Free mock tests available
                             </div>
 
                         </div>
 
-                        <button className="blue-btn">
-                            Explore Mock Tests <ArrowRight size={16} />
-                        </button>
+                        
 
                     </div>
 

@@ -117,7 +117,6 @@ function LeaderboardAndPointsSystem(){
 
                             <div className="rank-bottom">
                                 <span>Showing sample Top 5 of Top 100</span>
-                                <span>View Leaderboard <ArrowRight size={14} /></span>
                             </div>
 
                         </div>

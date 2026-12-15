@@ -31,7 +31,7 @@ function StudyResources(){
         }
     ];
     return (
-        <div className="part papers-part">
+        <div id="part papers-part" className="part papers-part">
 
                     <div className="papers-text">
 

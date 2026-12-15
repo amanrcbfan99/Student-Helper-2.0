@@ -1,8 +1,9 @@
 import { GraduationCap, ArrowRight } from "lucide-react"
 
-function FinalCTA(){
+function FinalCta(){
+    console.log("FinalCTA rendered");
     return (
-        <div className="last-banner">
+        <div id="Last-banner" className="last-banner">
 
                     <div className="banner-circle one"></div>
                     <div className="banner-circle two"></div>
@@ -36,4 +37,4 @@ function FinalCTA(){
     )
 }
 
-export default FinalCTA
+export default FinalCta

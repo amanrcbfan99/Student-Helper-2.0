@@ -32,7 +32,7 @@ function MyLibrary(){
                         </div>
 
                         <button className="outline-btn">
-                            Explore My Library <ArrowRight size={16} />
+                            Get Started <ArrowRight size={16} />
                         </button>
 
                     </div>

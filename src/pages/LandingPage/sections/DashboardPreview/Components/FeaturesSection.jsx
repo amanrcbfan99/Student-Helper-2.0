@@ -42,7 +42,7 @@ function FeaturesSection(){
 
     return (
 
-        <div className="part features-part">
+        <div  id="features" className="part features-part">
 
                     <div className="part-heading">
 
@@ -81,9 +81,6 @@ function FeaturesSection(){
 
                                     <p>{item.description}</p>
 
-                                    <span className="feature-link">
-                                        Explore <ArrowUpRight size={15} />
-                                    </span>
 
                                 </div>
 
