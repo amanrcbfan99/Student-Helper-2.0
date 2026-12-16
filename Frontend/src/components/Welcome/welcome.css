@@ -1,0 +1,186 @@
+/* ---------- Layout ---------- */
+
+.Section {
+    display: grid;
+    grid-template-columns: 1.6fr 1fr;
+    gap: 24px;
+    align-items: stretch;
+    padding: 32px;
+    background: linear-gradient(120deg, #eaf5ff 0%, #f7fbff 100%);
+    border: 1px solid #dcebf7;
+    border-radius: 20px;
+}
+
+/* ---------- Welcome message ---------- */
+
+.WelcomeMsg {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-width: 0;
+    padding: 8px 12px;
+}
+
+.WelcomeMsg .title h2 {
+    margin: 0 0 12px;
+    color: #1e3348;
+    font-size: 32px;
+    font-weight: 800;
+    line-height: 1.2;
+    letter-spacing: -0.3px;
+    overflow-wrap: anywhere;
+}
+
+.WelcomeMsg .tagline p {
+    max-width: 520px;
+    margin: 0;
+    color: #5b6b7e;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+/* ---------- Buttons ---------- */
+
+.WelcomeMsg .btns {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 28px;
+}
+
+.WelcomeMsg .btns button {
+    padding: 12px 22px;
+    border: 1.5px solid #2f7fc4;
+    border-radius: 10px;
+    background: #2f7fc4;
+    color: #fff;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+
+.WelcomeMsg .btns button:last-child {
+    background: #fff;
+    color: #2f7fc4;
+}
+
+.WelcomeMsg .btns button:first-child:hover {
+    background: #2569a5;
+    border-color: #2569a5;
+}
+
+.WelcomeMsg .btns button:last-child:hover {
+    background: #eff7ff;
+}
+
+.WelcomeMsg .btns button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 16px rgba(47, 127, 196, 0.2);
+}
+
+/* ---------- Leaderboard card ---------- */
+
+.Leaderboard {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 16px;
+    padding: 24px;
+    background: #ffffff;
+    border: 1px solid #e3ecf4;
+    border-radius: 14px;
+    box-shadow: 0 2px 10px rgba(30, 51, 72, 0.05);
+}
+
+/* small card heading */
+.Leaderboard::before {
+    content: "Leaderboard";
+    color: #6b7c8f;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.8px;
+    text-transform: uppercase;
+}
+
+/* points row, shown above the button */
+.Leaderboard span {
+    order: 1;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 16px;
+    background: #f4f9ff;
+    border: 1px solid #e0edf9;
+    border-radius: 10px;
+    color: #1e3348;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+/* icon badge */
+.Leaderboard span::before {
+    content: "★";
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 32px;
+    height: 32px;
+    background: #2f7fc4;
+    border-radius: 8px;
+    color: #fff;
+    font-size: 15px;
+}
+
+.Leaderboard button {
+    order: 2;
+    width: 100%;
+    padding: 12px 16px;
+    border: 1.5px solid #2f7fc4;
+    border-radius: 10px;
+    background: #fff;
+    color: #2f7fc4;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s ease, color 0.2s ease;
+}
+
+.Leaderboard button:hover {
+    background: #2f7fc4;
+    color: #fff;
+}
+
+/* ---------- Responsive ---------- */
+
+@media (max-width: 850px) {
+    .Section {
+        grid-template-columns: 1fr;
+        padding: 24px;
+    }
+
+    .WelcomeMsg {
+        padding: 4px;
+    }
+}
+
+@media (max-width: 500px) {
+    .Section {
+        padding: 16px;
+        gap: 16px;
+    }
+
+    .WelcomeMsg .title h2 {
+        font-size: 24px;
+    }
+
+    .WelcomeMsg .btns button {
+        flex: 1;
+        padding: 11px 12px;
+    }
+
+    .Leaderboard {
+        padding: 22px 18px;
+    }
+}
