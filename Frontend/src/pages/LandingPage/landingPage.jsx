@@ -1,10 +1,10 @@
-import Hero from "./sections/Hero/hero";
-import LandingNav from "./sections/LandingNav/landingNav";
-import SignUp from "./Components/AuthDrawer/signUp";
+import Hero from "../../components/landing/Hero/Hero";
+import LandingNav from "../../components/landing/LandingNav/LandingNav";
+import SignUp from "../../components/auth/AuthDrawer/SignUp";
 import { useState } from "react";
-import LandingPagePreview from "./sections/DashboardPreview/DashboardPreview";
+import LandingSections from "../../components/landing/LandingSections/LandingSections";
 
-function Landingpage(){
+function LandingPage(){
     const [isDrawerOpen, SetIsDrawerOpen]=useState(false)
     const [authMode, setAuthMode]= useState("signUp")
 
@@ -24,10 +24,10 @@ function Landingpage(){
         <>
             <LandingNav OpenEvent={OpenAuth} LoginMode={LoginMode} SignUpMode={SignUpMode}/>
             <Hero OpenEvent={OpenAuth} SignUpMode={SignUpMode}/>
-            <LandingPagePreview OpenEvent={OpenAuth} SignUpMode={SignUpMode}/>
+            <LandingSections OpenEvent={OpenAuth} SignUpMode={SignUpMode}/>
             {isDrawerOpen?<SignUp CloseEvent={CloseAuth} SignUpMode={SignUpMode} LoginMode={LoginMode} authMode={authMode}/>:null}
         </>
         
     )
 }
-export default Landingpage
+export default LandingPage
