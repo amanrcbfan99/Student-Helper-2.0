@@ -6,6 +6,7 @@ import axios from "axios"
 
 
 function SignUp({CloseEvent, SignUpMode, LoginMode, authMode}){
+    const [loading, setLoading]=useState(false)
     const [msg, setmsg]=useState("")
     const [formdata, setFormdata]= useState({
     username : "",
@@ -20,6 +21,7 @@ const handleEvent = (e)=>{
     })
 }
 const handleSubmit = async (e) => {
+    setLoading(true)
     e.preventDefault();
     setmsg("")
 
@@ -33,6 +35,9 @@ const handleSubmit = async (e) => {
 
     } catch (error) {
         setmsg(error.response.data.message );
+    }
+    finally {
+        setLoading(false)
     }
 };
     return (
@@ -60,7 +65,7 @@ const handleSubmit = async (e) => {
                         }
                         {authMode!=="Login"?<input required name="password" onChange={handleEvent} className="password" type="password" placeholder="Create a password"/>:<input required  className="password" name="password" type="password" onChange={handleEvent} placeholder="Enter your password"/>}
                         {msg===""?null:<p>{msg}</p>}
-                        {authMode!=="Login"?<button className="submit" type="submit">SignUp</button>:<button className="submit" onClick={handleSubmit} type="submit">Login</button>}
+                        {authMode!=="Login"?<button className="submit" disabled={loading} type="submit">{loading?"Please wait...":"SignUp"}</button>:<button className="submit" onClick={handleSubmit} type="submit">Login</button>}
                         {authMode!=="Login"? <span>By creating an account, you agree to our terms and privacy policy</span> : <span>By logging into your account, you agree to our terms and privacy policy</span>}
                     </form>
                     <div className="changeAuth">

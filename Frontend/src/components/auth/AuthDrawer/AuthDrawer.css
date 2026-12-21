@@ -17,7 +17,12 @@
 
     animation: overlayFade 0.3s ease forwards;
 }
-
+.submit:disabled {
+    background-color: #bdbdbd;
+    color: #666;
+    cursor: not-allowed;
+    opacity: 0.7;
+}
 
 /* ================================
    AUTH DRAWER
