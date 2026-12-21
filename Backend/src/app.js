@@ -2,7 +2,15 @@ const express = require("express")
 require(`dotenv`).config()
 const userRouter = require("./Routes/user.routes")
 const app = express()
+const cors = require("cors")
+
 app.use(express.json());
+
+app.use(cors({
+    origin: "http://localhost:5173"
+}));
+
 app.use("/user", userRouter)
+app.use(express.json())
 
 module.exports = app
