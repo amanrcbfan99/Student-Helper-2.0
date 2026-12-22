@@ -23,7 +23,52 @@
     cursor: not-allowed;
     opacity: 0.7;
 }
+/* ===== Validation errors ===== */
 
+/* Input with an error */
+.AuthDrawer form input.inputError {
+  border-color: #d9645c;
+  background-color: #fffafa;
+}
+
+.AuthDrawer form input.inputError:focus {
+  border-color: #c9493f;
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(201, 73, 63, 0.12);
+}
+
+/* Message under the input */
+.AuthDrawer form .fieldError {
+  display: flex;
+  align-items: center;
+  align-self: flex-start;
+  gap: 6px;
+  margin: -4px 0 0;   /* keeps the message close to its input */
+  padding-left: 2px;
+  color: #b93d34;
+  font-size: 12.5px;
+  font-weight: 500;
+  line-height: 1.4;
+  text-align: left;
+}
+
+.AuthDrawer form .fieldError svg {
+  flex-shrink: 0;
+}
+
+/* General server message (success or other errors) */
+.AuthDrawer form > p {
+  margin: 0;
+  color: #5f6470;
+  font-size: 13px;
+  line-height: 1.4;
+  text-align: center;
+}
+
+/* Don't show the same error twice */
+.AuthDrawer form:has(.fieldError) > p {
+  display: none;
+}
 /* ================================
    AUTH DRAWER
 ================================ */
