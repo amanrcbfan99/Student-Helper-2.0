@@ -71,7 +71,12 @@ async function login(req, res){
         id : userExists._id
     }, process.env.JWT_SECRET)
 
-    res.cookie("login-cookie", token)
+    res.cookie("login-cookie", token, {
+        httpOnly: true,
+        secure: false,
+        sameSite: "lax",
+        path: "/"
+    })
     res.status(200).json({
         message : "Logged in succesfully"
     })

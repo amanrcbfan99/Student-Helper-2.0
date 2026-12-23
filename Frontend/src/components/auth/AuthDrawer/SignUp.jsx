@@ -99,7 +99,10 @@ function SignUp({ CloseEvent, SignUpMode, LoginMode, authMode }) {
             const loginResponse = await axios.post("http://localhost:3000/user/login", {
                 "usernameOrEmail" : formdata.email,
                 "password" : formdata.password
-            })
+            }, 
+        {
+            withCredentials : true
+        })
             setmsg(loginResponse.data.message)
             setLoginSuccess(true)
 
