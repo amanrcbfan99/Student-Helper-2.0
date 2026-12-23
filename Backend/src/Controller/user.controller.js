@@ -1,10 +1,9 @@
 const userModel = require("../Models/user.model")
-const registerModel = require("../Models/user.model")
 const bcrypt = require("bcrypt")
 const jwt = require("jsonwebtoken")
 
 async function register(req, res){
-    console.log("Request body:", req.body);
+
     const {username, email, password} = req.body
     const emailAlreadyExist = await userModel.findOne({
         email
@@ -26,14 +25,14 @@ async function register(req, res){
     
     const hashPassword = await bcrypt.hash(password, 10)
 
-    const user = await registerModel.create({
+    const user = await userModel.create({
     username,
     email,
     password: hashPassword
 })
 
     const token = jwt.sign({
-        id : user.id},
+        id : user._id},
         process.env.JWT_SECRET
     )
 
@@ -42,5 +41,48 @@ async function register(req, res){
         user,
     })
 }
+async function login(req, res){
+    
+    const {usernameOrEmail, password}= req.body
+    try {
+        const userExists = await userModel.findOne({
+        $or : [
+        {email : usernameOrEmail},
+        {username : usernameOrEmail}
+        ]
+    })
+    if(!userExists){
+        return res.status(404).json({
+            message : "User not found"
+        })
+    }
+    console.log("Entered password:", password)
+    console.log("Stored password:", userExists.password)
+    console.log("username or email :", usernameOrEmail)
 
-module.exports = register
+    const passValid = await bcrypt.compare(password, userExists.password)
+    if(!passValid){
+        return res.status(401).json({
+            message : "Incorrect password"
+        })
+    }
+
+    const token = jwt.sign({
+        id : userExists._id
+    }, process.env.JWT_SECRET)
+
+    res.cookie("login-cookie", token)
+    res.status(200).json({
+        message : "Logged in succesfully"
+    })
+        
+    } catch (error) {
+        console.log(error)
+        res.status(500).json({
+            message : "Something went wrong during login"
+        })
+    }
+    
+}
+
+module.exports = {register,login}

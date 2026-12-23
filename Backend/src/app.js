@@ -4,7 +4,8 @@ const userRouter = require("./Routes/user.routes")
 const app = express()
 const cors = require("cors")
 
-app.use(express.json());
+app.use(express.json())
+app.use(express.urlencoded({ extended: true }))
 
 app.use(cors({
     origin: "http://localhost:5173"

@@ -4,6 +4,7 @@ const userSchema= new mongoose.Schema(
     {
         username : {
             type : String,
+            required : true,
             unique : true,
             lowercase: true,
             trim: true
@@ -19,7 +20,6 @@ const userSchema= new mongoose.Schema(
             type : String,
             trim: true,
             required : true,
-            select: false
         },
         role : {
             type : String,
@@ -56,4 +56,5 @@ const userSchema= new mongoose.Schema(
 )
 
 const userModel = mongoose.model("user", userSchema)
+
 module.exports = userModel
