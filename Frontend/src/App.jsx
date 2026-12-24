@@ -1,5 +1,5 @@
 import Dashboard from "./pages/Dashboard/Dashboard"
-import { Routes, Route } from "react-router"
+import { Routes, Route } from "react-router-dom"
 import LandingPage from "./pages/LandingPage/LandingPage"
 
 function Main(){

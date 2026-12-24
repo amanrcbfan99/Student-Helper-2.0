@@ -3,9 +3,12 @@ import { X } from "lucide-react"
 import "./AuthDrawer.css"
 import { useState } from "react"
 import axios from "axios"
+import { useNavigate } from "react-router-dom"
+
 
 
 function SignUp({ CloseEvent, SignUpMode, LoginMode, authMode }) {
+    const navigate = useNavigate()
     // Status
     const [loading, setLoading] = useState(false)
     const [msg, setmsg] = useState("")
@@ -73,6 +76,7 @@ function SignUp({ CloseEvent, SignUpMode, LoginMode, authMode }) {
 
             setmsg(response.data.message);
             setRegisterSuccess(true)
+            navigate("/dashboard")
 
         } catch (error) {
             setmsg(error.response.data.message)
@@ -105,6 +109,8 @@ function SignUp({ CloseEvent, SignUpMode, LoginMode, authMode }) {
         })
             setmsg(loginResponse.data.message)
             setLoginSuccess(true)
+
+            navigate("/dashboard")
 
         }
         
@@ -250,7 +256,7 @@ function SignUp({ CloseEvent, SignUpMode, LoginMode, authMode }) {
                             {/* Submit button */}
                             {authMode !== "Login"
                                 ? <>
-                                    <button onClick={handleSubmit} className="submit" disabled={loading} type="submit">
+                                    <button className="submit" disabled={loading} type="submit">
                                         {loading ? "Please wait..." : "SignUp"}
                                     </button> 
                                     {registerSuccess && (
