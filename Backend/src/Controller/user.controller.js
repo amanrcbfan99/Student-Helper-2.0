@@ -1,6 +1,8 @@
 const userModel = require("../Models/user.model")
 const bcrypt = require("bcrypt")
 const jwt = require("jsonwebtoken")
+const crypto = require("crypto")
+
 
 async function register(req, res){
 
@@ -22,6 +24,8 @@ async function register(req, res){
             message : "Username Already Taken"
         })
     }
+
+    const otp = crypto.randomInt(100000, 999999).toString()
     
     const hashPassword = await bcrypt.hash(password, 10)
 
