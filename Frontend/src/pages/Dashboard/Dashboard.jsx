@@ -5,26 +5,41 @@ import Welcome from '../../components/dashboard/Welcome/Welcome';
 import Statistics from '../../components/dashboard/Statistics/Statistics';
 import RecentResources from '../../components/dashboard/RecentResources/RecentResources';
 import Recommended from '../../components/dashboard/Recommendations/Recommendations';
+import axios from 'axios';
+import { useState, useEffect } from 'react';
 
 function Dashboard() {
+  const [user, setUser]=useState(null)
+
+  useEffect(()=>{
+        
+        async function fetchUser(){
+            const response = await axios.get("http://localhost:3000/user/me", {
+            withCredentials : true
+        })
+            setUser(response.data.userData)
+        }
+        fetchUser()
+
+    },[])
     return (
         
   <div className="dashboard">
 
-        <Sidebar/>
+        <Sidebar />
 
     {/* <!-- Main area --> */}
     <main className="main">
 
-        <Navbar/>
+        <Navbar user={user}/>
 
       {/* <!-- Welcome --> */}
       
-        <Welcome/>
+        <Welcome user={user}/>
 
       {/* <!-- Statistics --> */}
      
-        <Statistics/>
+        <Statistics user={user}/>
 
       {/* <!-- Content --> */}
       
@@ -32,11 +47,11 @@ function Dashboard() {
 
         {/* <!-- Recent resources --> */}
        
-       <RecentResources/>
+       <RecentResources user={user}/>
 
         {/* <!-- Recommended --> */}
 
-        <Recommended/>
+        <Recommended user={user}/>
         
       </div>
     </main>

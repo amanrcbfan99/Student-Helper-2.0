@@ -3,21 +3,7 @@ import "./Welcome.css"
 import axios from "axios"
 import { useEffect, useState } from "react"
 
- function Welcome() {
-
-    const [user, setUser] = useState(null)
-    
-    useEffect(()=>{
-        
-        async function fetchUser(){
-            const response = await axios.get("http://localhost:3000/user/me", {
-            withCredentials : true
-        })
-            setUser(response.data.userData)
-        }
-        fetchUser()
-
-    },[])
+ function Welcome({user}) {
 
     if (!user) {
         return <p>Loading user...</p>
