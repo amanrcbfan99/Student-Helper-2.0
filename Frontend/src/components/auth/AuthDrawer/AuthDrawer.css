@@ -140,6 +140,77 @@
     cursor: not-allowed;
     opacity: 0.7;
 }
+.otpSection {
+    --otp-accent: #4f46e5; /* change to your theme color */
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    width: 100%;
+}
+
+.otpSection .otpField {
+    display: flex;
+    align-items: center;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    padding-right: 6px;
+}
+
+.otpSection .otpField:focus-within {
+    border-color: var(--otp-accent);
+}
+
+.otpSection .otpField input {
+    flex: 1;
+    min-width: 0;
+    width: auto;
+    margin: 0;
+    padding: 10px 12px;
+    border: none;
+    outline: none;
+    background: transparent;
+}
+
+.otpSection .otpVerify,
+.otpSection .otpLink {
+    width: auto;
+    margin: 0;
+    padding: 4px 8px;
+    border: none;
+    background: none;
+    color: var(--otp-accent);
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.otpSection .otpVerify:disabled {
+    color: #9ca3af;
+    cursor: default;
+}
+
+.otpFooter {
+    display: flex;
+    align-items: center;
+}
+
+.otpSection .otpLink {
+    margin-left: auto;
+    padding: 0;
+}
+
+/* Error */
+.otpSection .otpField.hasError {
+    border-color: #ef4444;
+}
+
+.otpErrorText {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    color: #ef4444;
+    font-size: 12px;
+}
 
 /* ================================
    AUTH DRAWER

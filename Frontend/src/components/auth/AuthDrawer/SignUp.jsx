@@ -8,7 +8,9 @@ import { useNavigate } from "react-router-dom"
 
 
 function SignUp({ CloseEvent, SignUpMode, LoginMode, authMode }) {
+    
     const navigate = useNavigate()
+
     // Status
     const [loading, setLoading] = useState(false)
     const [msg, setmsg] = useState("")
@@ -71,7 +73,9 @@ function SignUp({ CloseEvent, SignUpMode, LoginMode, authMode }) {
         try {
             const response = await axios.post(
                 "http://localhost:3000/user/register",
-                formdata
+                formdata,{
+                    withCredentials : true
+                }
             );
 
             setmsg(response.data.message);

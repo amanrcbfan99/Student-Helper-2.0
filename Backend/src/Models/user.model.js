@@ -51,6 +51,11 @@ const userSchema= new mongoose.Schema(
             type : String,
             enum : ["College", "University", "School"],
             default : "College"
+        }, 
+        loyalityPoints : {
+            type : String,
+            default : "0"
+
         }
     }
 )

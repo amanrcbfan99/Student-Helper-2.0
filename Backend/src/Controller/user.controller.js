@@ -2,11 +2,38 @@ const userModel = require("../Models/user.model")
 const bcrypt = require("bcrypt")
 const jwt = require("jsonwebtoken")
 const crypto = require("crypto")
+const nodeMailer = require("nodemailer")
+// const transporter = nodeMailer.createTransport({
+    
+//     host : "smtp-relay.brevo.com",
+//     port : 587,
+//     secure : false,
+
+
+//     auth :{
+//         user : process.env.BREVO_SMTP_USER,
+//         pass : process.env.BREVO_SMTP_KEY
+//     }
+
+// })
+// async function registerVerification(req, res){
+
+    
+//     const otp = crypto.randomInt(100000, 1000000).toString()
+//     otp = generatedOTP
+//     await transporter.sendMail({
+//     from: process.env.SENDER_EMAIL,
+//     to: email,
+//     subject: "OTP Verification",
+//     text: `Your OTP is : ${otp}`
+// })
+// }
 
 
 async function register(req, res){
 
     const {username, email, password} = req.body
+
     const emailAlreadyExist = await userModel.findOne({
         email
     })
@@ -25,8 +52,6 @@ async function register(req, res){
         })
     }
 
-    const otp = crypto.randomInt(100000, 999999).toString()
-    
     const hashPassword = await bcrypt.hash(password, 10)
 
     const user = await userModel.create({
@@ -40,11 +65,24 @@ async function register(req, res){
         process.env.JWT_SECRET
     )
 
+    res.cookie("login-cookie", token, {
+        httpOnly: true,
+        secure: false,
+        sameSite: "lax",
+        path: "/"
+    })
+
     res.status(201).json({ 
         message : "User Registered successfully",
         user,
     })
+
+    
+
+    
+
 }
+
 async function login(req, res){
     
     const {usernameOrEmail, password}= req.body
@@ -93,5 +131,17 @@ async function login(req, res){
     }
     
 }
+async function displayCurrentUser(req, res){
+    try{
+        return res.status(200).json({
+            userData : req.user
+        })
+    }
+    catch (error){
+        res.status(500).json(
+            error
+        )
+    }
+}
 
-module.exports = {register,login}
+module.exports = {register,login, displayCurrentUser}

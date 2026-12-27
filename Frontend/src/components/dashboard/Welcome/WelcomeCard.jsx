@@ -7,7 +7,7 @@ function WelcomeCard({user}){
         
         <div className="WelcomeMsg">
             <div className="title">
-                <h2>Welcome {user.nickName},</h2>
+                <h2>Welcome {user.username},</h2>
             </div>
 
             <div className="tagline">
@@ -23,7 +23,7 @@ function WelcomeCard({user}){
 
         <div className="Leaderboard">
             <button>Explore Leaderboard</button>
-            <span>Your Points : {user.points}</span>
+            <span>Your Points : {user.loyalityPoints}</span>
         </div>
            
         
